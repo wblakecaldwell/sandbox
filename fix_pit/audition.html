@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Pit Prosody Audition — Before vs Qwen3 Zero-Shot Clone of am_fenrir</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #0f1219; color: #e2e8f0; margin: 28px; }
+  h1, h2 { color: #f8fafc; }
+  table { width: 100%; border-collapse: collapse; background: #161b26; border-radius: 10px; overflow: hidden; margin-bottom: 24px; }
+  th, td { padding: 10px 14px; border-bottom: 1px solid #2a3244; text-align: left; }
+  th { background: #1e2536; color: #38bdf8; font-size: 13px; text-transform: uppercase; }
+  audio { height: 34px; width: 280px; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 5px; font-size: 11px; font-weight: 700; }
+  .rec { background: #065f46; color: #6ee7b7; }
+  .old { background: #7f1d1d; color: #fca5a5; }
+  .kok { background: #334155; color: #cbd5e1; }
+</style>
+</head>
+<body>
+<h1>Episode 2 — "Pit!" Prosody Fix Audition</h1>
+
+<h2>1. "Congratulations, Pit!"</h2>
+<table>
+  <thead><tr><th>Take</th><th>Engine</th><th>Preview</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Current (video)</strong></td><td><span class="tag old">Kokoro + PSOLA pitch bend</span></td><td><audio controls src="../../voice/runs/kokoro_v2/cues/04_pivot.prosody.wav"></audio></td></tr>
+    <tr><td><strong>qwen_congrats_t60</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.60)</span></td><td><audio controls src="qwen_congrats_t60.wav"></audio></td></tr>
+    <tr><td><strong>qwen_congrats_t75</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.75)</span></td><td><audio controls src="qwen_congrats_t75.wav"></audio></td></tr>
+    <tr><td><strong>qwen_congrats_t85</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.85)</span></td><td><audio controls src="qwen_congrats_t85.wav"></audio></td></tr>
+    <tr><td><strong>qwen_congrats_excl</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir ("Pit!!")</span></td><td><audio controls src="qwen_congrats_excl.wav"></audio></td></tr>
+    <tr><td><strong>kokoro_congrats_pitt</strong></td><td><span class="tag kok">Kokoro ("Pitt!")</span></td><td><audio controls src="kokoro_congrats_pitt.wav"></audio></td></tr>
+    <tr><td><strong>kokoro_congrats_front</strong></td><td><span class="tag kok">Kokoro ("Pit, congratulations!")</span></td><td><audio controls src="kokoro_congrats_front.wav"></audio></td></tr>
+  </tbody>
+</table>
+
+<h2>2. "Good luck, Pit!"</h2>
+<table>
+  <thead><tr><th>Take</th><th>Engine</th><th>Preview</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Current (video)</strong></td><td><span class="tag old">Kokoro + PSOLA pitch bend</span></td><td><audio controls src="../../voice/runs/kokoro_v2/cues/06_luck.prosody.wav"></audio></td></tr>
+    <tr><td><strong>qwen_luck_t60</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.60)</span></td><td><audio controls src="qwen_luck_t60.wav"></audio></td></tr>
+    <tr><td><strong>qwen_luck_t75</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.75)</span></td><td><audio controls src="qwen_luck_t75.wav"></audio></td></tr>
+    <tr><td><strong>qwen_luck_t85</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir (temp 0.85)</span></td><td><audio controls src="qwen_luck_t85.wav"></audio></td></tr>
+    <tr><td><strong>qwen_luck_excl</strong></td><td><span class="tag rec">Qwen3 clone of am_fenrir ("Pit!!")</span></td><td><audio controls src="qwen_luck_excl.wav"></audio></td></tr>
+    <tr><td><strong>kokoro_luck_pitt</strong></td><td><span class="tag kok">Kokoro ("Pitt!")</span></td><td><audio controls src="kokoro_luck_pitt.wav"></audio></td></tr>
+    <tr><td><strong>kokoro_luck_front</strong></td><td><span class="tag kok">Kokoro ("Pit, good luck!")</span></td><td><audio controls src="kokoro_luck_front.wav"></audio></td></tr>
+  </tbody>
+</table>
+</body>
+</html>

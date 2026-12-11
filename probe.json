@@ -1,0 +1,336 @@
+[
+ {
+  "group": "pit",
+  "variant": 0,
+  "text": "Congratulations, Pit.",
+  "speed": 0.96,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 0,
+  "text": "Congratulations, Pit.",
+  "speed": 1.0,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 0,
+  "text": "Congratulations, Pit.",
+  "speed": 1.04,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 1,
+  "text": "Congratulations, Pit!",
+  "speed": 0.96,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 1,
+  "text": "Congratulations, Pit!",
+  "speed": 1.0,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 1,
+  "text": "Congratulations, Pit!",
+  "speed": 1.04,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 2,
+  "text": "Congratulations, [Pit](+2)!",
+  "speed": 0.96,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 2,
+  "text": "Congratulations, [Pit](+2)!",
+  "speed": 1.0,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 2,
+  "text": "Congratulations, [Pit](+2)!",
+  "speed": 1.04,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 3,
+  "text": "Congratulations... Pit!",
+  "speed": 0.96,
+  "heard": "Congratulations, Pitt!"
+ },
+ {
+  "group": "pit",
+  "variant": 3,
+  "text": "Congratulations... Pit!",
+  "speed": 1.0,
+  "heard": "Congratulations, Pitt!"
+ },
+ {
+  "group": "pit",
+  "variant": 3,
+  "text": "Congratulations... Pit!",
+  "speed": 1.04,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 4,
+  "text": "Congratulations, Pit!!",
+  "speed": 0.96,
+  "heard": "Congratulations, Pitt.",
+  "rise_in_word": -2.72,
+  "peak_vs_others": -4.5,
+  "mean_vs_others": -6.45,
+  "loud_vs_others": -3.39,
+  "dur": 0.44
+ },
+ {
+  "group": "pit",
+  "variant": 4,
+  "text": "Congratulations, Pit!!",
+  "speed": 1.0,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 4,
+  "text": "Congratulations, Pit!!",
+  "speed": 1.04,
+  "heard": "Congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 5,
+  "text": "Well done. Congratulations, Pit!",
+  "speed": 0.96,
+  "heard": "Well done, congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 5,
+  "text": "Well done. Congratulations, Pit!",
+  "speed": 1.0,
+  "heard": "Well done, congratulations, Pitt."
+ },
+ {
+  "group": "pit",
+  "variant": 5,
+  "text": "Well done. Congratulations, Pit!",
+  "speed": 1.04,
+  "heard": "Well done, congratulations, Pitt."
+ },
+ {
+  "group": "almost",
+  "variant": 0,
+  "text": "He almost made that look easy.",
+  "speed": 0.96,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": 1.85,
+  "peak_vs_others": 2.14,
+  "mean_vs_others": 5.44,
+  "loud_vs_others": 4.92,
+  "dur": 0.28
+ },
+ {
+  "group": "almost",
+  "variant": 0,
+  "text": "He almost made that look easy.",
+  "speed": 1.0,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": 1.78,
+  "peak_vs_others": 2.26,
+  "mean_vs_others": 5.56,
+  "loud_vs_others": 4.94,
+  "dur": 0.28
+ },
+ {
+  "group": "almost",
+  "variant": 0,
+  "text": "He almost made that look easy.",
+  "speed": 1.04,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": 2.76,
+  "peak_vs_others": 3.2,
+  "mean_vs_others": 5.27,
+  "loud_vs_others": 4.48,
+  "dur": 0.26
+ },
+ {
+  "group": "almost",
+  "variant": 1,
+  "text": "He almost... made that look easy.",
+  "speed": 0.96,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": -1.46,
+  "peak_vs_others": 2.7,
+  "mean_vs_others": 5.22,
+  "loud_vs_others": 5.47,
+  "dur": 0.34
+ },
+ {
+  "group": "almost",
+  "variant": 1,
+  "text": "He almost... made that look easy.",
+  "speed": 1.0,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": -1.75,
+  "peak_vs_others": 2.7,
+  "mean_vs_others": 5.39,
+  "loud_vs_others": 5.45,
+  "dur": 0.34
+ },
+ {
+  "group": "almost",
+  "variant": 1,
+  "text": "He almost... made that look easy.",
+  "speed": 1.04,
+  "heard": "He almost made that look easy.",
+  "rise_in_word": -0.01,
+  "peak_vs_others": 3.5,
+  "mean_vs_others": 5.88,
+  "loud_vs_others": 5.17,
+  "dur": 0.3
+ },
+ {
+  "group": "luck",
+  "variant": 0,
+  "text": "Good luck, Pit.",
+  "speed": 0.96,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 0,
+  "text": "Good luck, Pit.",
+  "speed": 1.0,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 0,
+  "text": "Good luck, Pit.",
+  "speed": 1.04,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 1,
+  "text": "Good luck, Pit!",
+  "speed": 0.96,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 1,
+  "text": "Good luck, Pit!",
+  "speed": 1.0,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 1,
+  "text": "Good luck, Pit!",
+  "speed": 1.04,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 2,
+  "text": "Good luck, [Pit](+2)!",
+  "speed": 0.96,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 2,
+  "text": "Good luck, [Pit](+2)!",
+  "speed": 1.0,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 2,
+  "text": "Good luck, [Pit](+2)!",
+  "speed": 1.04,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 3,
+  "text": "Good luck... Pit!",
+  "speed": 0.96,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 3,
+  "text": "Good luck... Pit!",
+  "speed": 1.0,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 3,
+  "text": "Good luck... Pit!",
+  "speed": 1.04,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 4,
+  "text": "Good luck, Pit!!",
+  "speed": 0.96,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 4,
+  "text": "Good luck, Pit!!",
+  "speed": 1.0,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 4,
+  "text": "Good luck, Pit!!",
+  "speed": 1.04,
+  "heard": "Good luck, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 5,
+  "text": "Good luck out there, Pit!",
+  "speed": 0.96,
+  "heard": "Good luck out there, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 5,
+  "text": "Good luck out there, Pit!",
+  "speed": 1.0,
+  "heard": "Good luck out there, Pitt!"
+ },
+ {
+  "group": "luck",
+  "variant": 5,
+  "text": "Good luck out there, Pit!",
+  "speed": 1.04,
+  "heard": "Good luck out there, Pitt.",
+  "rise_in_word": -1.5,
+  "peak_vs_others": -10.18,
+  "mean_vs_others": -8.94,
+  "loud_vs_others": -5.32,
+  "dur": 0.18
+ }
+]
